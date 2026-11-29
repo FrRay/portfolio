@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-11-28T10:35:13.277Z",
+  "updated_at": "2026-11-29T10:35:58.414Z",
   "repositories": [
+    {
+      "name": "realme-book-enhanced-opencore",
+      "html_url": "https://github.com/FrRay/realme-book-enhanced-opencore",
+      "description": "realme Book 增强版 macOS Sequoia 整机适配 / OpenCore EFI for the realme Book Enhanced Edition",
+      "fork": false,
+      "language": "PowerShell",
+      "stargazers_count": 3,
+      "updated_at": "2026-11-28T13:04:44Z"
+    },
     {
       "name": "tws3e-firmware-lab",
       "html_url": "https://github.com/FrRay/tws3e-firmware-lab",
@@ -9,15 +18,6 @@
       "language": "Python",
       "stargazers_count": 1,
       "updated_at": "2026-11-26T15:18:34Z"
-    },
-    {
-      "name": "realme-book-enhanced-opencore",
-      "html_url": "https://github.com/FrRay/realme-book-enhanced-opencore",
-      "description": "realme Book 增强版 macOS Sequoia 整机适配 / OpenCore EFI for the realme Book Enhanced Edition",
-      "fork": false,
-      "language": "PowerShell",
-      "stargazers_count": 2,
-      "updated_at": "2026-11-25T09:56:02Z"
     },
     {
       "name": "BiliLens",
